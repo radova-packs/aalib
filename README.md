@@ -1,34 +1,65 @@
-# [PACKAGE_NAME] 
+# AALIB 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/aalib)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+ASCII art graphic library
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://aa-project.sourceforge.net/aalib/       |   
+| License(s)        | LGPL-2.0-or-later       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 134.9 KB       |   
+| Installed Sise    | 284.3 KB       |   
+| Last Buid         | 2025-08-04 14:31 UTC       |    
+| Last Updated      | 2025-08-04 14:33 UTC       |   
+| Signature Date    | 2025-08-04 14:32 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main    | Make | Optional         | Check | Required              |
+|---------|------|------------------|-------|-----------------------|
+| glibc   | None | xorg-fonts-misc  | None  | gimp                  |
+| gpm     |      | xorg-mkfontscale |       | gst-plugins-good      |
+| libx11  |      |                  |       | mplayer               |
+| ncurses |      |                  |       | vlc-plugin-aalib      |
+| slang   |      |                  |       | xine-ui               |
+|         |      |                  |       | xine-lib              |
+|         |      |                  |       | gst-devtools          |
+|         |      |                  |       | gst-devtools-libs     |
+|         |      |                  |       | gst-editing-services  |
+|         |      |                  |       | gst-libav             |
+|         |      |                  |       | gst-plugin-gtk        |
+|         |      |                  |       | gst-plugin-hip        |
+|         |      |                  |       | gst-plugin-msdk       |
+|         |      |                  |       | gst-plugin-onnx       |
+|         |      |                  |       | gst-plugin-opencv     |
+|         |      |                  |       | gst-plugin-qml6       |
+|         |      |                  |       | gst-plugin-qmlgl      |
+|         |      |                  |       | gst-plugin-qsv        |
+|         |      |                  |       | gst-plugin-svthevcenc |
+|         |      |                  |       | gst-plugin-va         |
+|         |      |                  |       | gst-plugin-wpe2       |
+|         |      |                  |       | gst-plugins-bad       |
+|         |      |                  |       | gst-plugins-bad-libs  |
+|         |      |                  |       | gst-plugins-base      |
+|         |      |                  |       | gst-plugins-base-libs |
+|         |      |                  |       | gst-plugins-ugly      |
+|         |      |                  |       | gst-python            |
+|         |      |                  |       | gst-rtsp-server       |
+|         |      |                  |       | gstreamer             |
+|         |      |                  |       | gstreamer-docs        |
+|         |      |                  |       | libvlc                |
+|         |      |                  |       | vlc                   |
 
 
 
